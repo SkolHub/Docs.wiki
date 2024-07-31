@@ -2,7 +2,7 @@
 
 SchoolHub Web este varianta de browser a sistemului SchoolHub Classroom. Aceasta conține view-uri pentru profesori și elevi și este view only din motive de securitate.
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/72cbfc3d-38c3-45c3-89f3-cbd4a5c17e74/2ac3561a-787b-4976-8684-2c6f70424a89/Untitled.png)
+![Untitled](https://github.com/user-attachments/assets/42d1ad8d-1ab9-4953-877f-7ea47296197a)
 
 # Pagini
 
@@ -22,7 +22,7 @@ SchoolHub web este alcătuit din următoarele pagini:
         - Classwork (Conține toate testele și temele la din cadrul unei materii)
         - Classbook (Conține date despre studenți precum note și absențe din cadrul unei materii)
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/72cbfc3d-38c3-45c3-89f3-cbd4a5c17e74/60ff47d9-e32a-4785-8301-0f51e599557d/Untitled.png)
+![Untitled](https://github.com/user-attachments/assets/f16d6f8e-c514-49f7-a8fc-809093ac4cfa)
 
 # Tehnologii
 
